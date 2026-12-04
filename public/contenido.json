@@ -1,0 +1,194 @@
+{
+  "config": {
+    "whatsapp": "5491130538412",
+    "whatsappVisible": "11 3053-8412",
+    "mail": "danielagodoy.artes@gmail.com",
+    "lugar": "Espacio Aura, José Mármol, Buenos Aires",
+    "instagram": "https://www.instagram.com/terapiayarte_dg/",
+    "facebook": "https://www.facebook.com/ArteterapiaMiUniverso",
+    "pinterest": "https://ar.pinterest.com/TerapiayArteDani/"
+  },
+  "hero": {
+    "frase": "Un espacio para detener el automático",
+    "titulo": "Arteterapia para volver a escucharte",
+    "texto": "Talleres, encuentros y sesiones donde el dibujo, el color, la escritura y el mindfulness te ayudan a soltar la exigencia, desbloquear tu creatividad y reconectar con vos. No necesitás saber dibujar.",
+    "donde": "Espacio Aura · frente a la estación de José Mármol, Buenos Aires · y online por Zoom",
+    "foto1": "img/collage.jpg",
+    "foto2": "img/grupo.jpg",
+    "etiqueta": "Te lo merecés"
+  },
+  "bienvenida": {
+    "pregunta": "¿Estás cansada de pensar, organizar y sostenerlo todo, y necesitás un espacio para simplemente crear?",
+    "saludo": "¡Bienvenida!",
+    "texto": "Quizás no necesitás tener todas las respuestas. Tal vez necesitás un espacio donde puedas detenerte, expresarte libremente y empezar a escuchar nuevamente tu propia voz.\n\nAcá no buscamos dibujos perfectos: el arte es el medio para explorarnos, expresarnos y disfrutar del proceso."
+  },
+  "espaciosIntro": {
+    "frase": "Conocé todos mis espacios",
+    "titulo": "Elegí el tuyo",
+    "texto": "Tocá cada uno para ver de qué se trata, fotos, preguntas frecuentes y valores.",
+    "beneficio": "**Beneficio:** siendo parte de cualquiera de mis espacios tenés descuentos en los otros talleres y sesiones."
+  },
+  "espacios": [
+    {
+      "id": "taller",
+      "visible": true,
+      "nombre": "Taller de Arteterapia Grupal",
+      "corto": "Taller grupal",
+      "foto": "img/acuarelas.jpg",
+      "bajada": "Dibujo arteterapéutico para el desbloqueo creativo y antiestrés.",
+      "meta": "Presencial · 1 h semanal",
+      "intro": "Son encuentros de arteterapia creativa para hacer una pausa, soltar la exigencia y volver a disfrutar del simple hecho de crear.\n\nCompartimos presencialmente un espacio junto a otras mujeres para crear, inspirarnos, compartir ideas y plasmar distintas propuestas de dibujo y pintura terapéutica que desbloquean la creatividad y dejan suelta nuestra esencia interior.\n\nTodo sucede en un ambiente cálido, relajante y cuidado, con música, aromas y plantas, pensado para que puedas bajar el ritmo y conectar con vos.",
+      "secciones": [
+        {
+          "titulo": "¿Cómo son las clases?",
+          "tipo": "chips",
+          "texto": "Durante una hora hacemos propuestas de dibujo para expresarnos libremente y conectar con el momento presente. Experimentamos con líneas, formas, colores y dibujos espontáneos:",
+          "items": ["Mandala libre", "Mandala con puntillismo", "Líneas repetitivas", "Garabato transformado", "Patrones repetitivos", "Dibujo de una sola línea", "Rostro imaginario", "La mancha", "Composición con formas geométricas", "Dibujar la música", "Dibujo colectivo"],
+          "foto": ""
+        },
+        {
+          "titulo": "¿Para qué sirve?",
+          "tipo": "lista",
+          "texto": "No buscamos hacer dibujos perfectos ni interpretar lo que aparece en ellos: la propuesta es permitirte crear, explorar y disfrutar del proceso. Es un espacio para trabajar:",
+          "items": ["Estimulación cognitiva", "Inspiración para seguir creando", "Menos estrés, tensión y ruido mental", "Regulación de la respiración y el ritmo", "Coordinación y motricidad fina", "Atención plena y concentración", "Expresión emocional", "Flexibilidad mental", "Conexión cuerpo-mente", "Bienestar, disfrute y autoestima", "Conexión con tus deseos", "La satisfacción de darte este espacio"],
+          "foto": ""
+        }
+      ],
+      "si": ["Necesitás hacer una pausa, bajar el ritmo y buscás concentración.", "Sentís la mente acelerada, saturada o sobrecargada.", "Buscás inspiración y desbloquear tu creatividad.", "Disfrutás de dibujar, pintar o experimentar con materiales, aunque no sepas dibujar.", "Buscás un espacio de expresión, relajación y disfrute.", "Querés sumar actividades creativas que favorezcan tu bienestar."],
+      "no": ["Buscás una terapia psicológica individual o el tratamiento de una problemática específica.", "Necesitás trabajar traumas o situaciones emocionales profundas.", "Esperás interpretaciones psicológicas de tus dibujos.", "Querés aprender técnicas profesionales de dibujo o pintura.", "No tenés disponibilidad para participar activamente."],
+      "faq": [
+        {"p": "¿Necesito saber dibujar?", "r": "No. Las propuestas las puede hacer cualquier persona: tienen un fin terapéutico y de disfrute, no técnico ni psicológico."},
+        {"p": "¿Tengo que saber qué quiero trabajar?", "r": "No. Las propuestas se dan clase a clase y cada una va a su ritmo."},
+        {"p": "¿Qué materiales usamos? ¿Están incluidos?", "r": "La cuota incluye todos los materiales plásticos básicos: hojas, acrílicos, acuarelas, colores y pinceles. Si alguna propuesta necesita otro material, lo acordamos antes."},
+        {"p": "¿Puedo hacer una sola clase?", "r": "Sí, abonás esa clase. Igual el taller está pensado como un proceso de 4 clases al mes."},
+        {"p": "¿Las clases son presenciales?", "r": "Sí, únicamente presenciales, en Espacio Aura, frente a la estación de José Mármol."}
+      ],
+      "galeria": [
+        {"src": "img/acuarelas.jpg", "texto": "Acuarelas en Espacio Aura"},
+        {"src": "img/pintando.jpg", "texto": "Pintar sin miedo"},
+        {"src": "img/grupo.jpg", "texto": "Nuestro círculo"},
+        {"src": "img/brillar.jpg", "texto": "Me doy permiso"}
+      ],
+      "datos": [{"k": "Día", "v": "Jueves 18 a 19 h"}, {"k": "Duración", "v": "60 min, 1 vez por semana"}, {"k": "Proceso", "v": "4 clases al mes"}, {"k": "Lugar", "v": "Espacio Aura, José Mármol"}, {"k": "Incluye", "v": "Materiales y recursos"}],
+      "precios": [{"monto": "$60.000", "detalle": "por mes"}],
+      "boton": "Quiero consultar",
+      "nota": "Escribime y armamos juntas lo que necesitás.",
+      "mensaje": "Hola Dani! Quiero sumarme al Taller de Arteterapia Grupal"
+    },
+    {
+      "id": "sesiones",
+      "visible": true,
+      "nombre": "Terapia Creativa Integral",
+      "corto": "Sesiones individuales",
+      "foto": "img/emociones.jpg",
+      "bajada": "Sesiones 1 a 1 para trabajar lo que necesites profundizar.",
+      "meta": "Presencial u online · 4 sesiones al mes",
+      "intro": "Un espacio de acompañamiento para mujeres que están atravesando un cambio, el fin de una etapa, una crisis, o simplemente necesitan estar más conectadas consigo mismas.\n\nA través de la escritura, el mindfulness, el movimiento, la creatividad y el arte trabajamos aquello que muchas veces cuesta poner en palabras. Las sesiones no se limitan a hablar y pensar: son para sentir, explorar, transformar e integrar quiénes somos y nuestras emociones, con compasión y amor.\n\nCada encuentro tiene una estructura, pero no todas las sesiones son iguales. La propuesta es paulatina y progresiva, respetando tus tiempos. A medida que construimos confianza, podemos profundizar en distintos aspectos de tu vida.",
+      "secciones": [
+        {"titulo": "Qué incluye", "tipo": "chips", "texto": "", "items": ["Mindfulness y meditación", "Ejercicios de arteterapia", "Journaling y escritura terapéutica", "Tu bitácora de artista", "Oráculo", "Libreta de journaling", "Playlist de musicoterapia"], "foto": ""},
+        {"titulo": "¿Qué vas a lograr?", "tipo": "lista", "texto": "A lo largo del proceso vamos a trabajar para:", "items": ["Escucharte más", "Reconocer lo que sentís", "Expresar emociones y necesidades", "Identificar tus deseos", "Cuestionar el automático", "Reconocer patrones de autoexigencia", "Fortalecer tu valoración", "Conectar con tu esencia", "Poner límites", "Tomar decisiones alineadas con vos"], "foto": ""},
+        {"titulo": "", "tipo": "texto", "texto": "La intención es que sientas más alivio, más conexión con vos, más claridad y ganas de seguir explorándote. Seguramente al terminar cada sesión te lleves una pregunta nueva, una imagen, una sensación o una idea que te acompañe los días siguientes.", "items": [], "foto": ""}
+      ],
+      "si": ["Estás atravesando un cambio o una crisis: una separación, la jubilación, la casa sin los chicos.", "Te sentís perdida, bloqueada o desconectada de vos misma.", "Tenés mucho ruido mental y te cuesta parar y poner en palabras lo que te pasa.", "Necesitás volver a conectar con tus deseos, tu esencia y tu propia voz.", "Querés explorar de otra manera lo que ya no podés guardar “bajo la alfombra”."],
+      "no": ["Buscás una solución inmediata o una respuesta predeterminada.", "Esperás que otra persona te diga qué decisión tomar.", "No querés involucrarte activamente en tu proceso.", "Buscás exclusivamente una actividad artística técnica.", "Esperás que una única sesión produzca una transformación completa."],
+      "faq": [
+        {"p": "¿Necesito saber dibujar?", "r": "No. No es un taller de dibujo: el fin no es una obra de arte, sino que el arte es el medio con el que nos exploramos y expresamos."},
+        {"p": "¿Tengo que saber qué quiero trabajar?", "r": "No, la mayoría no lo sabe y por eso estamos acá. Empezamos registrando cómo estás y desde ahí encontramos juntas qué necesitás explorar, transformar y sanar."},
+        {"p": "¿Qué materiales necesito?", "r": "Depende de cada sesión. En los encuentros presenciales cuento con materiales y recursos; para las sesiones online te aviso antes qué tener a mano."},
+        {"p": "¿Puedo hacer una sola sesión?", "r": "No, son mínimo 4 sesiones al mes, porque la propuesta es un proceso progresivo que necesita continuidad para poder profundizar."},
+        {"p": "¿Son presenciales u online?", "r": "Podés elegir: presencial en Espacio Aura (José Mármol) u online por Zoom."},
+        {"p": "¿Y si me cuesta hablar de lo que siento?", "r": "Justamente por eso creé este espacio. Usamos la escritura, el arte, el cuerpo y los sentidos como canales alternativos de expresión, a tu tiempo."}
+      ],
+      "galeria": [
+        {"src": "img/emociones.jpg", "texto": "El mapa de las emociones"},
+        {"src": "img/limites.jpg", "texto": "Puentes y límites"},
+        {"src": "img/manos.jpg", "texto": "Huellas compartidas"},
+        {"src": "img/journal.jpg", "texto": "Journal terapéutico"}
+      ],
+      "datos": [{"k": "Duración", "v": "60 min, 1 vez por semana"}, {"k": "Proceso", "v": "Mínimo 4 sesiones al mes"}, {"k": "Presencial", "v": "Espacio Aura, José Mármol"}, {"k": "Online", "v": "Por Zoom"}, {"k": "Incluye", "v": "Materiales y recursos"}],
+      "precios": [{"monto": "$190.000", "detalle": "el mes completo (USD 190)"}, {"monto": "$50.000", "detalle": "por sesión (USD 50)"}],
+      "boton": "Quiero consultar",
+      "nota": "Escribime y armamos juntas lo que necesitás.",
+      "mensaje": "Hola Dani! Quiero info de las sesiones de Terapia Creativa Integral"
+    },
+    {
+      "id": "encuentros",
+      "visible": true,
+      "nombre": "Encuentros Creativos Mensuales",
+      "corto": "Encuentros mensuales",
+      "foto": "img/manos.jpg",
+      "bajada": "Creamos un objeto para conectar con nosotras en un círculo de mujeres.",
+      "meta": "Presencial · 1 vez al mes · 3 h",
+      "intro": "Realizamos un objeto para conectar con nosotras e inspirarnos en un círculo de mujeres.",
+      "secciones": [],
+      "si": [],
+      "no": [],
+      "faq": [],
+      "galeria": [
+        {"src": "img/grupo.jpg", "texto": "Nuestro círculo"},
+        {"src": "img/manos.jpg", "texto": "Huellas compartidas"}
+      ],
+      "datos": [{"k": "Frecuencia", "v": "1 vez al mes"}, {"k": "Duración", "v": "3 horas"}, {"k": "Modalidad", "v": "Presencial"}],
+      "precios": [{"monto": "Consultar", "detalle": "próxima fecha y valor"}],
+      "boton": "Quiero consultar",
+      "nota": "Escribime y te paso la próxima fecha.",
+      "mensaje": "Hola Dani! Quiero info del próximo Encuentro Creativo"
+    },
+    {
+      "id": "esencia-viva",
+      "visible": true,
+      "nombre": "Programa Esencia Viva",
+      "corto": "Esencia Viva (online)",
+      "foto": "img/journal.jpg",
+      "bajada": "Programa online de 2 meses con clases grabadas y acompañamiento.",
+      "meta": "Online · 2 meses",
+      "intro": "Programa online de 2 meses.",
+      "secciones": [
+        {"titulo": "Qué incluye", "tipo": "lista", "texto": "", "items": ["8 clases grabadas", "Cuaderno con ejercicios completos", "Grupo de seguimiento", "2 sesiones personalizadas", "Playlist de musicoterapia", "Afirmaciones y checklist"], "foto": ""}
+      ],
+      "si": [],
+      "no": [],
+      "faq": [],
+      "galeria": [],
+      "datos": [{"k": "Duración", "v": "2 meses"}, {"k": "Modalidad", "v": "Online"}, {"k": "Clases", "v": "8 grabadas"}, {"k": "Sesiones", "v": "2 personalizadas"}],
+      "precios": [{"monto": "$299.000", "detalle": "el programa completo (USD 200)"}],
+      "boton": "Quiero consultar",
+      "nota": "Escribime y te cuento cómo se adapta a vos.",
+      "mensaje": "Hola Dani! Quiero info del Programa Esencia Viva"
+    }
+  ],
+  "galeria": {
+    "frase": "Lo que nace en los encuentros",
+    "titulo": "Galería",
+    "fotos": [
+      {"src": "img/collage.jpg", "texto": "Bitácora de artista"},
+      {"src": "img/brillar.jpg", "texto": "Me doy permiso"},
+      {"src": "img/emociones.jpg", "texto": "El mapa de las emociones"},
+      {"src": "img/acuarelas.jpg", "texto": "Acuarelas en Espacio Aura"},
+      {"src": "img/limites.jpg", "texto": "Puentes y límites"},
+      {"src": "img/pintando.jpg", "texto": "Pintar sin miedo"},
+      {"src": "img/manos.jpg", "texto": "Huellas compartidas"},
+      {"src": "img/journal.jpg", "texto": "Journal terapéutico"},
+      {"src": "img/grupo.jpg", "texto": "Nuestro círculo"}
+    ]
+  },
+  "sobreMi": {
+    "frase": "Hola, soy Dani",
+    "nombre": "Daniela Godoy",
+    "foto": "img/daniela.jpg",
+    "texto": "Soy artista plástica, profesora de Artes Visuales y arteterapeuta. Tengo formación en Psicología Holística Transpersonal, soy gestora de proyectos culturales y me formé en un diplomado de Escritura Terapéutica y Meditación Mindfulness con Arteterapia.\n\nVivo en Buenos Aires y trabajo en una escuela secundaria superior, donde convivo con experiencias de resolución de conflictos familiares y problemáticas actuales. También organizo y participo en eventos culturales, educativos y artísticos.\n\nAcompaño a mujeres que atraviesan cambios, crisis o momentos de desconexión y necesitan volver a escucharse, reconocerse en su versión y sus deseos actuales, y expresarlo a través del arte, la escritura terapéutica, el mindfulness y el journaling.\n\nSoy dueña y creadora de **Espacio AURA**, un lugar dedicado a mujeres donde doy talleres junto a otros profesionales: terapéuticos, creativos y para emprendedoras.",
+    "etiquetas": ["Arteterapia", "Mindfulness", "Escritura terapéutica", "Journaling", "Psicología holística", "Círculo de mujeres"]
+  },
+  "testimonios": {
+    "frase": "Nuestras alumnas",
+    "titulo": "Lo que cuentan ellas",
+    "items": [
+      {"destacado": "Salgo de las sesiones muy bien, sintiendo que trabajé en mí, que tengo más claras cosas que uno no percibe en el día a día.", "texto": "Me siento más conectada con la vida y el entusiasmo. Enfrento con más positividad el día a día. Tengo la sensación de entrar en lo esencial de lo sencillo, de lo cotidiano, concentrándome en su magia y en la maravilla de estar vivo.\n\nDesarrollé la acuarela, que era un pendiente que tenía, y volví con placer a la poesía que tenía olvidada. Encontré un intercambio perfecto y excelente con mi arteterapeuta.", "nombre": "Rosa"},
+      {"destacado": "Me ayudó a apreciar las cosas simples. Sin apuros, sin impaciencia, disfrutando de ellas.", "texto": "Desde que comencé arteterapia noté una mejoría en mi bienestar general y en la confianza en mí. Me ayudó a reconocer mis fortalezas, mis defectos, mis emociones, y a intentar poner límites a la “mona loca” (mi mente) y a las personas.\n\nIntento pensar, sentir y actuar en el presente, sintiéndome agradecida y practicando meditación a diario. Además me aportó herramientas para “amigarme” con el insomnio y tratarlo con amabilidad.", "nombre": "Marisa"}
+    ]
+  },
+  "contacto": {
+    "titulo": "¿Te gustaría regalarte este momento?",
+    "texto": "Escribime y te cuento días, horarios y cómo reservar tu lugar. Completá el formulario y se abre WhatsApp con tu mensaje listo para enviar."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "terapia-y-arte",
+  "description": "Landing de Terapia y Arte (Daniela Godoy) con panel /admin sobre Netlify Blobs",
+  "scripts": {
+    "dev": "netlify dev"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^11.1.12",
+    "@netlify/cache": "^4.2.2"
+  },
+  "private": true,
+  "type": "module"
+}

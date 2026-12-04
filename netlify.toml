@@ -1,0 +1,19 @@
+# Sitio estático + 3 funciones. No hay build: Netlify publica /public tal cual.
+# Los cambios que se hacen desde /admin se guardan en Netlify Blobs, así que NO generan deploys.
+[build]
+  publish = "public"
+  functions = "netlify/functions"
+
+[functions]
+  node_bundler = "esbuild"
+
+[[headers]]
+  for = "/admin/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+    Cache-Control = "no-store"
+
+[[headers]]
+  for = "/img/*"
+  [headers.values]
+    Cache-Control = "public, max-age=2592000"
