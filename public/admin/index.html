@@ -150,6 +150,7 @@ dialog::backdrop{background:rgb(40 15 35/.55)}
 <div id="toast" role="status"></div>
 <input type="file" id="file" accept="image/*" hidden>
 
+<script src="migraciones.js"></script>
 <script>
 (()=>{
 /* ---------- utilidades ---------- */
@@ -210,6 +211,8 @@ async function start(){
     const draft=localStorage.getItem('tya-draft');
     if(draft&&draft!==SAVED&&confirm('Encontré cambios que no llegaste a guardar la última vez. ¿Querés recuperarlos?')){S=JSON.parse(draft)}
     else localStorage.removeItem('tya-draft');
+    const hechas=window.aplicarMigraciones?aplicarMigraciones(S):[];
+    if(hechas.length)setTimeout(()=>alert('Apliqué estas correcciones:\n\n• '+hechas.join('\n• ')+'\n\nRevisalas y tocá “Guardar y publicar” para que se vean en el sitio.'),300);
   }
   render();
 }
@@ -238,9 +241,10 @@ const NEW={
 /* ---------- pantallas ---------- */
 const V={
   portada:()=>`<div class="vh"><div><h2>Portada</h2><p>Lo primero que se ve al entrar al sitio.</p></div></div>
-    <div class="card">${F.text('Frase manuscrita (arriba del título)','hero.frase')}${F.text('Título principal','hero.titulo')}${F.area('Texto','hero.texto',3)}${F.text('Dónde (línea chiquita abajo)','hero.donde')}</div>
+    <div class="card"><h3>Nombre arriba de todo</h3><div class="grid2">${F.text('Nombre del sitio','marca.titulo','','Terapia y Arte')}${F.text('Tu nombre (chiquito, debajo)','marca.firma','','Daniela Godoy')}</div></div>
+    <div class="card">${F.text('Frase manuscrita (arriba del título)','hero.frase')}${F.text('Título principal','hero.titulo')}${F.area('Texto','hero.texto',3)}<div class="grid2">${F.text('Botón principal (abre WhatsApp)','hero.boton1','','Quiero empezar')}${F.text('Botón secundario (baja a los servicios)','hero.boton2','','Conocé mis servicios')}</div></div>
     <div class="card"><h3>Fotos de portada</h3><div class="grid2">${F.img('Foto grande','hero.foto1','Queda recortada en forma de arco: mejor vertical.')}${F.img('Foto chica','hero.foto2')}</div>${F.text('Frase sobre las fotos','hero.etiqueta')}</div>
-    <div class="card"><h3>Bienvenida</h3><p class="desc">La franja rosada debajo de la portada.</p>${F.area('Pregunta grande','bienvenida.pregunta',2,'')}${F.text('Saludo manuscrito','bienvenida.saludo')}${F.area('Texto','bienvenida.texto',5)}</div>`,
+    <div class="card"><h3>Bienvenida</h3><p class="desc">La franja rosada debajo de la portada.</p>${F.area('Pregunta grande','bienvenida.pregunta',3,'')}${F.text('Saludo manuscrito (opcional)','bienvenida.saludo')}${F.area('Texto','bienvenida.texto',5)}</div>`,
 
   espaciosIntro:()=>`<div class="vh"><div><h2>Sección Espacios</h2><p>El título de la sección y el beneficio que aparece debajo de las tarjetas.</p></div></div>
     <div class="card">${F.text('Frase manuscrita','espaciosIntro.frase')}${F.text('Título','espaciosIntro.titulo')}${F.area('Texto al costado','espaciosIntro.texto',2,'')}${F.area('Beneficio (recuadro punteado)','espaciosIntro.beneficio',2,'Dejalo vacío para que no aparezca. Para negrita: **así**.')}</div>`,
@@ -280,6 +284,7 @@ const V={
     <div class="card"><h3>Sección final</h3>${F.text('Título','contacto.titulo')}${F.area('Texto','contacto.texto',3)}</div>
     <div class="card"><h3>Datos</h3><div class="grid2">${F.text('WhatsApp (para los botones)','config.whatsapp','Con código de país y sin espacios: 549 + área + número.','5491130538412')}${F.text('WhatsApp (como se muestra)','config.whatsappVisible','','11 3053-8412')}</div>
       ${F.text('Mail','config.mail')}${F.text('Dónde','config.lugar')}
+      ${F.text('Link de Google Maps','config.mapa','Cada vez que en el sitio aparece “Espacio Aura” o “José Mármol”, se convierte en un link a este mapa. Ahora apunta a la estación José Mármol.')}
       <div class="grid2">${F.text('Instagram (link)','config.instagram')}${F.text('Facebook (link)','config.facebook')}</div>${F.text('Pinterest (link)','config.pinterest','Dejá vacío el que no quieras mostrar.')}</div>`,
 };
 
